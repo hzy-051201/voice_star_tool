@@ -1,4 +1,4 @@
-# voice_star_tool
+# voice_star_tool（数字信号大作业）
 
 ## 项目简介
 
@@ -225,8 +225,3 @@ distance = sqrt(sum((标准化差异 × 权重)^2) / sum(权重^2))
 
 ---
 
-## 项目名称
-
-```text
-voice_star_tool
-```
